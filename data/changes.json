@@ -1,5 +1,1548 @@
 [
  {
+  "datum": "2026-11-30",
+  "bron": "2026-11-30T23:45:04.055+01:00",
+  "aantallen": {
+   "toegevoegd": 68,
+   "verwijderd": 0,
+   "gewijzigd": 112
+  },
+  "toegevoegd": [
+   {
+    "naam": "3wbalie.sso3w.nl",
+    "org": "Buitenlandse Zaken"
+   },
+   {
+    "naam": "3wformulieren.nl",
+    "org": "Buitenlandse Zaken"
+   },
+   {
+    "naam": "adrs.architectuur.ciz.nl",
+    "org": "CIZ"
+   },
+   {
+    "naam": "architectuur.ciz.nl",
+    "org": "CIZ"
+   },
+   {
+    "naam": "bas.ciz.nl",
+    "org": "CIZ"
+   },
+   {
+    "naam": "bestelportaal.denhaag.nl",
+    "org": "Gemeente Den Haag"
+   },
+   {
+    "naam": "cmv-kandidaat.sso3w.nl",
+    "org": "Buitenlandse Zaken"
+   },
+   {
+    "naam": "cmv-opdrachtgever.sso3w.nl",
+    "org": "Buitenlandse Zaken"
+   },
+   {
+    "naam": "consular.mfaservices.nl",
+    "org": "Buitenlandse Zaken"
+   },
+   {
+    "naam": "ctddatadownloader.rws.nl",
+    "org": "Rijkswaterstaat"
+   },
+   {
+    "naam": "culturalcrossings.nl",
+    "org": "Buitenlandse Zaken"
+   },
+   {
+    "naam": "defensiedichtbij.com",
+    "org": "Defensie"
+   },
+   {
+    "naam": "defensiedichtbij.eu",
+    "org": "Defensie"
+   },
+   {
+    "naam": "defensiedichtbij.nl",
+    "org": "Defensie"
+   },
+   {
+    "naam": "design.digitaledienst.overheid.nl",
+    "org": "Economische Zaken en Klimaat"
+   },
+   {
+    "naam": "dp2026.deltaprogramma.nl",
+    "org": "Infrastructuur en Waterstaat"
+   },
+   {
+    "naam": "e.innova58.nl",
+    "org": "Rijkswaterstaat"
+   },
+   {
+    "naam": "ecer.minbuza.nl",
+    "org": "Buitenlandse Zaken"
+   },
+   {
+    "naam": "eevidence.nl",
+    "org": "Rijksdienst voor Ondernemend Nederland"
+   },
+   {
+    "naam": "english.naarnederland.nl",
+    "org": "Dienst Uitvoering Onderwijs"
+   },
+   {
+    "naam": "intercop.nl",
+    "org": "Politie"
+   },
+   {
+    "naam": "meldkamersamenwerking.nl",
+    "org": "Politie"
+   },
+   {
+    "naam": "ministryofdefence.nl",
+    "org": "Defensie"
+   },
+   {
+    "naam": "mnsw.minienw.nl",
+    "org": "Infrastructuur en Waterstaat"
+   },
+   {
+    "naam": "mso.oprijk.nl",
+    "org": "Organisatie en Personeel Rijk"
+   },
+   {
+    "naam": "msp.oprijk.nl",
+    "org": "Organisatie en Personeel Rijk"
+   },
+   {
+    "naam": "msr.oprijk.nl",
+    "org": "Organisatie en Personeel Rijk"
+   },
+   {
+    "naam": "nerds.digitaledienst.overheid.nl",
+    "org": "Economische Zaken en Klimaat"
+   },
+   {
+    "naam": "netwerkkennisveiligheid.nl",
+    "org": "Rijksdienst voor Ondernemend Nederland"
+   },
+   {
+    "naam": "onlineform.culture.gov.nl",
+    "org": "Buitenlandse Zaken"
+   },
+   {
+    "naam": "p-direkt-a.oprijk.nl",
+    "org": "Organisatie en Personeel Rijk"
+   },
+   {
+    "naam": "p-direkt-o.oprijk.nl",
+    "org": "Organisatie en Personeel Rijk"
+   },
+   {
+    "naam": "p-direkt-r.oprijk.nl",
+    "org": "Organisatie en Personeel Rijk"
+   },
+   {
+    "naam": "p-direkt.oprijk.nl",
+    "org": "Organisatie en Personeel Rijk"
+   },
+   {
+    "naam": "penmp.eu",
+    "org": "Politie"
+   },
+   {
+    "naam": "penmp.nl",
+    "org": "Politie"
+   },
+   {
+    "naam": "politiekpcn.com",
+    "org": "Rijksdienst Caribisch Nederland"
+   },
+   {
+    "naam": "postergenerator.laatjenietinterneppen.nl",
+    "org": "Justitie en Veiligheid"
+   },
+   {
+    "naam": "projecten.architectuur.ciz.nl",
+    "org": "CIZ"
+   },
+   {
+    "naam": "registry.flow.rws.nl",
+    "org": "Rijkswaterstaat"
+   },
+   {
+    "naam": "ruimtedashboard.rijksapplicaties.nl",
+    "org": "Binnenlandse Zaken en Koninkrijksrelaties"
+   },
+   {
+    "naam": "samenzoeken.nl",
+    "org": "Politie"
+   },
+   {
+    "naam": "sanctionsreportingoffice.nl",
+    "org": "Buitenlandse Zaken"
+   },
+   {
+    "naam": "staatscommissieoverheidsingrijpengezinnen.nl",
+    "org": "Justitie en Veiligheid"
+   },
+   {
+    "naam": "teamouders.nl",
+    "org": "Volksgezondheid, Welzijn en Sport"
+   },
+   {
+    "naam": "veiligdronevliegen.nl",
+    "org": "Infrastructuur en Waterstaat"
+   },
+   {
+    "naam": "verkiezingentoolkit.nl",
+    "org": "Dienst voor het kadaster en de openbare registers"
+   },
+   {
+    "naam": "webmeeting.minbuza.nl",
+    "org": "Buitenlandse Zaken"
+   },
+   {
+    "naam": "wetten.rvo.nl",
+    "org": "Rijksdienst voor Ondernemend Nederland"
+   },
+   {
+    "naam": "woo.minfin.nl",
+    "org": "Financiën"
+   },
+   {
+    "naam": "www.3wformulieren.nl",
+    "org": "Buitenlandse Zaken"
+   },
+   {
+    "naam": "www.centruminternationaalrecht.nl",
+    "org": "Buitenlandse Zaken"
+   },
+   {
+    "naam": "www.defensiedichtbij.com",
+    "org": "Defensie"
+   },
+   {
+    "naam": "www.defensiedichtbij.eu",
+    "org": "Defensie"
+   },
+   {
+    "naam": "www.defensiedichtbij.nl",
+    "org": "Defensie"
+   },
+   {
+    "naam": "www.eevidence.nl",
+    "org": "Rijksdienst voor Ondernemend Nederland"
+   },
+   {
+    "naam": "www.intercop.nl",
+    "org": "Politie"
+   },
+   {
+    "naam": "www.meldkamersamenwerking.nl",
+    "org": "Politie"
+   },
+   {
+    "naam": "www.mijn-betaaloverzicht.nl",
+    "org": "Centraal Justitieel Incassobureau"
+   },
+   {
+    "naam": "www.ministryofdefence.nl",
+    "org": "Defensie"
+   },
+   {
+    "naam": "www.penmp.eu",
+    "org": "Politie"
+   },
+   {
+    "naam": "www.penmp.nl",
+    "org": "Politie"
+   },
+   {
+    "naam": "www.samenzoeken.nl",
+    "org": "Politie"
+   },
+   {
+    "naam": "www.sanctionsreportingoffice.nl",
+    "org": "Buitenlandse Zaken"
+   },
+   {
+    "naam": "www.staatscommissieoverheidsingrijpengezinnen.nl",
+    "org": "Justitie en Veiligheid"
+   },
+   {
+    "naam": "www.veiligdronevliegen.nl",
+    "org": "Infrastructuur en Waterstaat"
+   },
+   {
+    "naam": "www.verkiezingentoolkit.nl",
+    "org": "Dienst voor het kadaster en de openbare registers"
+   },
+   {
+    "naam": "zorgenjeugdcn.nl",
+    "org": "Volksgezondheid, Welzijn en Sport"
+   }
+  ],
+  "verwijderd": [],
+  "gewijzigd": [
+   {
+    "naam": "agriculturefromholland.nl",
+    "org": "Landbouw, Visserij, Voedselzekerheid en Natuur",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "aid.nl",
+    "org": "Economische Zaken en Klimaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "ams-closures.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "attachments.politiekpcn.com",
+    "org": "Binnenlandse Zaken en Koninkrijksrelaties",
+    "velden": [
+     {
+      "veld": "onder",
+      "van": null,
+      "naar": "politiekpcn.com"
+     }
+    ]
+   },
+   {
+    "naam": "attachments.politiekpcn.com",
+    "org": "Rijksdienst Caribisch Nederland",
+    "velden": [
+     {
+      "veld": "onder",
+      "van": null,
+      "naar": "politiekpcn.com"
+     },
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "autodiscover.kcbr.nl",
+    "org": "Justitie en Veiligheid",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "autodiscover.ndwcloud.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "benikgemiddeld.nl",
+    "org": "Centraal Bureau voor de Statistiek",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "bereikbaarheid.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "cbm.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "cbsjaarboek.nl",
+    "org": "Centraal Bureau voor de Statistiek",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "cms-info.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "cns-ndw.nl",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "consignatiekas.rijksoverheid.nl",
+    "org": "Dienst Publiek en Communicatie",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "daisi.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "dashboards.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "data-backoffice.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "data.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "dataquality.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "desktop.politiekpcn.com",
+    "org": "Binnenlandse Zaken en Koninkrijksrelaties",
+    "velden": [
+     {
+      "veld": "onder",
+      "van": null,
+      "naar": "politiekpcn.com"
+     }
+    ]
+   },
+   {
+    "naam": "desktop.politiekpcn.com",
+    "org": "Rijksdienst Caribisch Nederland",
+    "velden": [
+     {
+      "veld": "onder",
+      "van": null,
+      "naar": "politiekpcn.com"
+     },
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "diego.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "docs.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "docs.toegangspuntmobiliteit.nl",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "eevidence.nl",
+    "org": "Justitie en Veiligheid",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "elearning.ordz.nl",
+    "org": "Volksgezondheid, Welzijn en Sport",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "english.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "english.zorgenjeugdcn.nl",
+    "org": "Volksgezondheid, Welzijn en Sport",
+    "velden": [
+     {
+      "veld": "onder",
+      "van": null,
+      "naar": "zorgenjeugdcn.nl"
+     }
+    ]
+   },
+   {
+    "naam": "huismobiliteit.nl",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "huisvanmobiliteit.nl",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "huisvoormobiliteit.nl",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "inweva.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "k-lmo.nl",
+    "org": "Politie",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "kaart.nationaalwegenbestand.nl",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "kbdp.nl",
+    "org": "Politie",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "keycloak.ndwcloud.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "knooppunt-hoevelaken.nl",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "lvmb.nl",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "magazines.defensiedichtbij.com",
+    "org": "Defensie",
+    "velden": [
+     {
+      "veld": "onder",
+      "van": null,
+      "naar": "defensiedichtbij.com"
+     }
+    ]
+   },
+   {
+    "naam": "magazines.defensiedichtbij.eu",
+    "org": "Defensie",
+    "velden": [
+     {
+      "veld": "onder",
+      "van": null,
+      "naar": "defensiedichtbij.eu"
+     }
+    ]
+   },
+   {
+    "naam": "magazines.defensiedichtbij.nl",
+    "org": "Defensie",
+    "velden": [
+     {
+      "veld": "onder",
+      "van": null,
+      "naar": "defensiedichtbij.nl"
+     }
+    ]
+   },
+   {
+    "naam": "mail.aanvalopoverval.nl",
+    "org": "Politie",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "mail.kbdp.nl",
+    "org": "Politie",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "mail.politiekpcn.com",
+    "org": "Binnenlandse Zaken en Koninkrijksrelaties",
+    "velden": [
+     {
+      "veld": "onder",
+      "van": null,
+      "naar": "politiekpcn.com"
+     }
+    ]
+   },
+   {
+    "naam": "mail.politiekpcn.com",
+    "org": "Rijksdienst Caribisch Nederland",
+    "velden": [
+     {
+      "veld": "onder",
+      "van": null,
+      "naar": "politiekpcn.com"
+     },
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "mail.servicedeskndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "mail.werkconferentieboerenkpi.nl",
+    "org": "Landbouw, Visserij, Voedselzekerheid en Natuur",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "melvin.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "mijn.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "mijn.staging.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "mirta2deilvught.nl",
+    "org": "Infrastructuur en Waterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "mlops-monitoring.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "mlops-platform.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "mlops-tracking.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "mpbounces.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "mpbounces.servicedeskndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "nationaalwegenbestand.nl",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "ncis-ref.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "ncis.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "ndwviewer.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "nost-france.org",
+    "org": "Buitenlandse Zaken",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "nsp-toekomstglb.nl",
+    "org": "Landbouw, Visserij, Voedselzekerheid en Natuur",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "ntm.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "opendata.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "originsunknown.org",
+    "org": "Onderwijs, Cultuur en Wetenschap",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "panoramax.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "papiamentu.zorgenjeugdcn.nl",
+    "org": "Volksgezondheid, Welzijn en Sport",
+    "velden": [
+     {
+      "veld": "onder",
+      "van": null,
+      "naar": "zorgenjeugdcn.nl"
+     }
+    ]
+   },
+   {
+    "naam": "pm-bounces.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "put-kpi-dashboard.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "reistijdtrajecten.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "routeradar.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "sandbox00002.innovatiezone.nl",
+    "org": "Dienst Justitiële Inrichtingen",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "secure.politiekpcn.com",
+    "org": "Binnenlandse Zaken en Koninkrijksrelaties",
+    "velden": [
+     {
+      "veld": "onder",
+      "van": null,
+      "naar": "politiekpcn.com"
+     }
+    ]
+   },
+   {
+    "naam": "secure.politiekpcn.com",
+    "org": "Rijksdienst Caribisch Nederland",
+    "velden": [
+     {
+      "veld": "onder",
+      "van": null,
+      "naar": "politiekpcn.com"
+     },
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "slim-reizen.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "startupdelta.org",
+    "org": "Economische Zaken en Klimaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "tisgrade.eu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "toegangspuntmobiliteit.nl",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "topdesk-mx.politiekpcn.com",
+    "org": "Binnenlandse Zaken en Koninkrijksrelaties",
+    "velden": [
+     {
+      "veld": "onder",
+      "van": null,
+      "naar": "politiekpcn.com"
+     }
+    ]
+   },
+   {
+    "naam": "topdesk-mx.politiekpcn.com",
+    "org": "Rijksdienst Caribisch Nederland",
+    "velden": [
+     {
+      "veld": "onder",
+      "van": null,
+      "naar": "politiekpcn.com"
+     },
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "vegetatiemonitor.rijkswaterstaat.nl",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "ventilerenzogedaan.nl",
+    "org": "Volksgezondheid, Welzijn en Sport",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "verkeersveiligheid.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "verkiezingentoolkit.nl",
+    "org": "Binnenlandse Zaken en Koninkrijksrelaties",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "verzorgingsplaats.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "vild.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "vm-ivra.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "wegkenmerken.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "werkconferentieboerenkpi.nl",
+    "org": "Landbouw, Visserij, Voedselzekerheid en Natuur",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "werkenvoorderva.nl",
+    "org": "Raad voor Accreditatie",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "www.agriculturefromholland.nl",
+    "org": "Landbouw, Visserij, Voedselzekerheid en Natuur",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "www.aid.nl",
+    "org": "Economische Zaken en Klimaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "www.benikgemiddeld.nl",
+    "org": "Centraal Bureau voor de Statistiek",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "www.cbsjaarboek.nl",
+    "org": "Centraal Bureau voor de Statistiek",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "www.eevidence.nl",
+    "org": "Justitie en Veiligheid",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "www.k-lmo.nl",
+    "org": "Politie",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "www.knooppunt-hoevelaken.nl",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "www.lvmb.nl",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "www.mirta2deilvught.nl",
+    "org": "Infrastructuur en Waterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "www.nationaalwegenbestand.nl",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "www.ndw.nu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "www.nost-france.org",
+    "org": "Buitenlandse Zaken",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "www.originsunknown.org",
+    "org": "Onderwijs, Cultuur en Wetenschap",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "www.startupdelta.org",
+    "org": "Economische Zaken en Klimaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "www.tisgrade.eu",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "www.toegangspuntmobiliteit.nl",
+    "org": "Rijkswaterstaat",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "www.ventilerenzogedaan.nl",
+    "org": "Volksgezondheid, Welzijn en Sport",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "www.verkiezingentoolkit.nl",
+    "org": "Binnenlandse Zaken en Koninkrijksrelaties",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "www.werkconferentieboerenkpi.nl",
+    "org": "Landbouw, Visserij, Voedselzekerheid en Natuur",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "www.werkenvoorderva.nl",
+    "org": "Raad voor Accreditatie",
+    "velden": [
+     {
+      "veld": "tot",
+      "van": null,
+      "naar": "2026-11-30"
+     }
+    ]
+   },
+   {
+    "naam": "www.zorgenjeugdcn.nl",
+    "org": "Volksgezondheid, Welzijn en Sport",
+    "velden": [
+     {
+      "veld": "onder",
+      "van": null,
+      "naar": "zorgenjeugdcn.nl"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "datum": "2026-11-18",
   "bron": "2026-11-18T23:45:03.658+01:00",
   "aantallen": {
