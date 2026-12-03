@@ -1,5 +1,22 @@
 [
  {
+  "datum": "2026-12-02",
+  "bron": "2026-12-02T23:45:03.988+01:00",
+  "aantallen": {
+   "toegevoegd": 1,
+   "verwijderd": 0,
+   "gewijzigd": 0
+  },
+  "toegevoegd": [
+   {
+    "naam": "www.gegevenshuis.nl",
+    "org": "Het Gegevenshuis"
+   }
+  ],
+  "verwijderd": [],
+  "gewijzigd": []
+ },
+ {
   "datum": "2026-11-30",
   "bron": "2026-11-30T23:45:04.055+01:00",
   "aantallen": {
