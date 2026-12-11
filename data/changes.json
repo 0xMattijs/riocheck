@@ -1,5 +1,22 @@
 [
  {
+  "datum": "2026-12-10",
+  "bron": "2026-12-10T23:45:03.408+01:00",
+  "aantallen": {
+   "toegevoegd": 1,
+   "verwijderd": 0,
+   "gewijzigd": 0
+  },
+  "toegevoegd": [
+   {
+    "naam": "noordwijk.nl",
+    "org": "Gemeente Noordwijk"
+   }
+  ],
+  "verwijderd": [],
+  "gewijzigd": []
+ },
+ {
   "datum": "2026-12-02",
   "bron": "2026-12-02T23:45:03.988+01:00",
   "aantallen": {
