@@ -1,5 +1,166 @@
 [
  {
+  "datum": "2026-12-11",
+  "bron": "2026-12-11T23:45:03.427+01:00",
+  "aantallen": {
+   "toegevoegd": 37,
+   "verwijderd": 0,
+   "gewijzigd": 0
+  },
+  "toegevoegd": [
+   {
+    "naam": "belastingen.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "berichten.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "duurzaamkoggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "e.koggenlandspreekt.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "enterpriseregistration.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "felix.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "gemeentekoggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "gemkgl.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "goprod.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "gotest.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "iburgerzaken.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "ibzpink.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "ik-acc.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "ik.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "jboss.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "koggenbad.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "koggenland.aqqo.com",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "koggenland.mijnafspraakmaken.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "koggenland.publicaties.app",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "koggenlandinkaart.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "lvolo-test.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "lvolo.prod.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "mks.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "nedglobe.cadac.com",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "prefill.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "raad.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "simcms.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "simsite.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "transfer.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "validsign-prod.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "vris.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "werkenbij.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "wion.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "www.koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "www.zwembad-koggenland.nl",
+    "org": "Gemeente Koggenland"
+   },
+   {
+    "naam": "zwembad-koggenland.nl",
+    "org": "Gemeente Koggenland"
+   }
+  ],
+  "verwijderd": [],
+  "gewijzigd": []
+ },
+ {
   "datum": "2026-12-10",
   "bron": "2026-12-10T23:45:03.408+01:00",
   "aantallen": {
